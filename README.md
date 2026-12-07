@@ -27,6 +27,7 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/G-Rajashekar/dsa-solutions/tree/master/0242-valid-anagram) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/G-Rajashekar/dsa-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/G-Rajashekar/dsa-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/G-Rajashekar/dsa-solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Sorting
@@ -81,6 +82,7 @@
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/G-Rajashekar/dsa-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/G-Rajashekar/dsa-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/G-Rajashekar/dsa-solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3693-climbing-stairs-ii](https://github.com/G-Rajashekar/dsa-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Math
@@ -91,6 +93,7 @@
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/G-Rajashekar/dsa-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/G-Rajashekar/dsa-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Sliding Window
 |  |
